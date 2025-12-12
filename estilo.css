@@ -1,0 +1,293 @@
+.titulo {
+    text-align: center;
+    margin-top: 0;
+    font-size: 4.0rem;
+    background-color: #3B2A1E;
+    color: whitesmoke;
+    padding-bottom: 35px
+    
+}
+
+
+hr {
+    border: none; 
+    height: 10px; 
+    background-color: #DAA520; 
+    margin: 0; 
+}
+
+body {
+    background-color: #A67B5B;
+    
+
+} 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+
+
+header p {
+    text-align: center;    
+    max-width: 800px;       
+    margin: 0 auto;         
+    line-height: 1.6;       
+    font-size: 18px;
+    margin-top: 25px;
+    font-size: 1.6rem;
+    font-family: 'Montserrat', sans-serif; font-weight: 500;
+    
+    
+  }
+
+  
+  
+  /* tamanho da imagem */
+  .logo img {
+    width: 80px;   /* ajuste conforme necessário */
+    height: auto;  /* mantém proporção */
+  }
+
+ header {
+    position: relative;
+
+ }
+
+ .logo {
+    position: absolute;
+    top: -13px;
+    right: 10px;
+    width: 80px;
+    height: auto;
+}
+
+.historia {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-size: 18px;
+  margin-top: 20px;
+  font-size: 1.6rem;
+  font-family: 'Montserrat', sans-serif; font-weight: 500;
+}
+
+.botao {
+  display: inline-block;
+  margin: 40px auto;
+  padding: 15px 40px;
+  background-color: #4a3425;
+  color: white; /* Cor da escrita */
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Open Sans', sans-serif; /* Fonte melhor */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botao:hover {
+  background-color: #5b3d2b;
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #3B2A1E; /* marrom escuro */
+  color: #f5e6d3; /* bege claro */
+  padding: 30px 20px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 60;
+}
+
+footer h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #DAA520; /* dourado */
+}
+
+footer a {
+  color: #f5e6d3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #DAA520; /* dourado no hover */
+  text-decoration: underline;
+}
+
+.container {
+  text-align: center;
+}
+
+.titulo {
+  text-align: center;
+  margin-top: 0;
+  font-size: 4.0rem;
+  background-color: #3B2A1E;
+  color: whitesmoke;
+  padding-bottom: 35px
+}
+
+hr {
+  border: none;
+  height: 10px;
+  background-color: #DAA520;
+  margin: 0;
+}
+
+body {
+  background-color: #A67B5B;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header p {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-size: 1.6rem;
+  margin-top: 25px;
+  font-family: 'Montserrat', sans-serif; 
+  font-weight: 500;
+}
+
+/* tamanho da imagem */
+.logo img {
+  width: 80px;  
+  height: auto; 
+}
+
+header {
+  position: relative;
+}
+
+.logo {
+  position: absolute;
+  top: -13px;
+  right: 10px;
+  width: 80px;
+  height: auto;
+
+  /* ------- z-index solicitado ------- */
+  z-index: 10; 
+}
+
+.historia {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-size: 1.6rem;
+  margin-top: 20px;
+  font-family: 'Montserrat', sans-serif; 
+  font-weight: 500;
+
+  /* ------- BOX MODEL adicionado ------- */
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid rgba(255,255,255,0.20);
+}
+
+.botao {
+  display: inline-block;
+  margin: 40px auto;
+  padding: 15px 40px;
+  background-color: #4a3425;
+  color: white; 
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Open Sans', sans-serif;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botao:hover {
+  background-color: #5b3d2b;
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #3B2A1E;
+  color: #f5e6d3;
+  padding: 30px 20px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 60px;
+}
+
+footer h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #DAA520; 
+}
+
+footer a {
+  color: #f5e6d3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #DAA520;
+  text-decoration: underline;
+}
+
+.container {
+  text-align: center;
+}
+
+/* --------------------------------------------------
+ ----------------- RESPONSIVIDADE -----------------
+ (Mantém seu layout igual, apenas adapta)
+-------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+  .titulo {
+      font-size: 2.8rem;
+      padding-bottom: 25px;
+  }
+
+  header p,
+  .historia {
+      padding: 0 10px;
+      font-size: 1.3rem;
+  }
+
+  .logo {
+      width: 60px;
+      right: 5px;
+  }
+
+  .botao {
+      font-size: 16px;
+      padding: 12px 30px;
+  }
+}
+.container img {
+  display: block;       /* para poder usar margin auto */
+  margin: 20px auto 0;  /* topo: 20px de espaço, horizontal: auto (centraliza), bottom: 0 */
+  max-width: 100%;      /* para ficar responsivo */
+  height: auto;
+  border-radius: 5px;   /* opcional, deixa cantos arredondados */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* opcional, leve sombra para destacar */
+}
